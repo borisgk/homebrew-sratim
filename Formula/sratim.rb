@@ -1,12 +1,12 @@
 class Sratim < Formula
   desc "Ultra-lightweight, high-performance media server written in pure Zig"
   homepage "https://github.com/borisgk/sratim"
-  version "1.36.10"
+  version "1.36.11"
 
   on_macos do
     on_arm do
       url "https://github.com/borisgk/sratim/releases/download/v#{version}/sratim-macos-aarch64"
-      sha256 "e2dd47fb8b1ca54001ca4688ff6845d913616c2d490a5ecb9c1c39b54c2d9434"
+      sha256 "9fb6370a40919660fa5cd0996d97298b32bb330bb63e2f89e3d22fd0395ec712"
 
       def install
         bin.install "sratim-macos-aarch64" => "sratim"
