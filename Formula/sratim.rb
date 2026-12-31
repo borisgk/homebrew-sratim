@@ -34,7 +34,7 @@ class Sratim < Formula
     keep_alive true
     log_path var/"log/sratim.log"
     error_log_path var/"log/sratim.err.log"
-    process_type :background
+    process_type :interactive
   end
 
   def caveats
